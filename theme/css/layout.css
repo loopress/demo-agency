@@ -1,0 +1,97 @@
+/* One 12 column grid for every page. Text never spans more than 7 columns (about 70 characters),
+   photos break out of it on purpose. */
+:root {
+  --c-max: 1440px;
+  --c-margin: clamp(20px, 5vw, 72px);
+  --c-gap: clamp(16px, 2.2vw, 32px);
+  --c-rule: 1px solid var(--wp--preset--color--contrast);
+  --c-hair: 1px solid var(--wp--preset--color--accent-2);
+  --c-space: clamp(72px, 10vw, 160px);
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.c-main {
+  margin: 0;
+  padding-bottom: var(--c-space);
+}
+
+.c-grid,
+.c-section {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--c-gap);
+  box-sizing: border-box;
+  max-width: var(--c-max);
+  margin-inline: auto;
+  padding-inline: var(--c-margin);
+}
+
+.c-section {
+  margin-top: var(--c-space);
+}
+
+.c-section > * {
+  grid-column: 1 / -1;
+}
+
+.c-text {
+  grid-column: 1 / span 7;
+  max-width: 68ch;
+}
+
+.c-text--offset {
+  grid-column: 5 / span 7;
+}
+
+@media (max-width: 900px) {
+  .c-text,
+  .c-text--offset {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Headings: the serif carries the voice, the sans carries the facts. */
+h1,
+h2,
+h3 {
+  margin: 0;
+  text-wrap: balance;
+}
+
+h1 em,
+h2 em {
+  font-style: italic;
+}
+
+p {
+  margin: 0 0 1em;
+  text-wrap: pretty;
+}
+
+.c-label {
+  margin: 0 0 1.25rem;
+  font-size: var(--wp--preset--font-size--small);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--wp--preset--color--accent-3);
+}
+
+.c-lead {
+  font-size: var(--wp--preset--font-size--large);
+  line-height: 1.4;
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--wp--preset--color--accent-1);
+  outline-offset: 3px;
+}

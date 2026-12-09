@@ -1,0 +1,7 @@
+{
+  "name": "permalink_structure",
+  "value": "/%postname%/",
+  "autoload": "on",
+  "revision": "9b9cf8fea367d802db5eb807b7f09677b276dac10e3d43e7358a1efeedade404",
+  "readonly": false
+}

@@ -1,0 +1,64 @@
+{
+  "settings": {
+    "color": {
+      "palette": [
+        { "color": "#F2EFE8", "name": "Lime wash", "slug": "base" },
+        { "color": "#1C1C1A", "name": "Ink", "slug": "contrast" },
+        { "color": "#A8361B", "name": "Minium", "slug": "accent-1" },
+        { "color": "#DDD7CB", "name": "Tuffeau", "slug": "accent-2" },
+        { "color": "#5C5A55", "name": "Graphite", "slug": "accent-3" },
+        { "color": "#FAF8F4", "name": "Tracing paper", "slug": "accent-4" }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        { "name": "Instrument Serif", "slug": "instrument-serif", "fontFamily": "\"Instrument Serif\", Georgia, serif" },
+        { "name": "Instrument Sans", "slug": "instrument-sans", "fontFamily": "\"Instrument Sans\", \"Helvetica Neue\", Arial, sans-serif" }
+      ],
+      "fontSizes": [
+        { "name": "Small", "slug": "small", "size": "0.8125rem", "fluid": false },
+        { "name": "Medium", "slug": "medium", "size": "1.0625rem", "fluid": { "min": "1rem", "max": "1.125rem" } },
+        { "name": "Large", "slug": "large", "size": "1.5rem", "fluid": { "min": "1.25rem", "max": "1.75rem" } },
+        { "name": "Extra large", "slug": "x-large", "size": "2.5rem", "fluid": { "min": "1.875rem", "max": "3.25rem" } },
+        { "name": "Display", "slug": "xx-large", "size": "5rem", "fluid": { "min": "2.75rem", "max": "6.5rem" } }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|contrast"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|instrument-sans",
+      "fontSize": "var:preset|font-size|medium",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|instrument-serif",
+          "fontWeight": "400",
+          "lineHeight": "1.05",
+          "letterSpacing": "-0.01em"
+        }
+      },
+      "h1": { "typography": { "fontSize": "var:preset|font-size|xx-large" } },
+      "h2": { "typography": { "fontSize": "var:preset|font-size|x-large" } },
+      "h3": { "typography": { "fontSize": "var:preset|font-size|large" } },
+      "link": {
+        "color": { "text": "var:preset|color|contrast" },
+        ":hover": { "color": { "text": "var:preset|color|accent-1" } }
+      },
+      "button": {
+        "color": {
+          "background": "var:preset|color|contrast",
+          "text": "var:preset|color|base"
+        },
+        "border": { "radius": "0" },
+        "typography": { "fontFamily": "var:preset|font-family|instrument-sans", "fontWeight": "500" }
+      }
+    }
+  }
+}

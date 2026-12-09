@@ -1,0 +1,7 @@
+/* Atelier Vasseur Lind. Palette, families and the type scale live in Global Styles
+   (theme/twentytwentyfive-global-styles.json), used here through the CSS variables WordPress
+   generates for them. This file holds what Global Styles cannot: the faces, the grid, the plates. */
+@import "./fonts.css";
+@import "./layout.css";
+@import "./components.css";
+@import "./photos.css";

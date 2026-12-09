@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "loopress/site-nav",
+  "title": "Site navigation",
+  "description": "The studio name, the main pages and the language switch, in the language of the page being viewed.",
+  "category": "theme",
+  "attributes": {
+    "area": { "type": "string", "enum": ["header", "footer"], "default": "header" }
+  },
+  "style": "file:./style.css"
+}

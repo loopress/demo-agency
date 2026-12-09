@@ -1,0 +1,23 @@
+{
+  "name": "polylang",
+  "value": {
+    "force_lang": 1,
+    "domains": [],
+    "hide_default": true,
+    "rewrite": true,
+    "redirect_lang": 1,
+    "browser": false,
+    "media_support": false,
+    "post_types": [],
+    "taxonomies": [],
+    "sync": [],
+    "default_lang": "fr",
+    "nav_menus": [],
+    "first_activation": 1796835923,
+    "previous_version": "",
+    "version": "3.9.3"
+  },
+  "autoload": "on",
+  "revision": "8d011af227486f36a66636af8275be2dc319cf3b35a1c45b74705a8a886f865a",
+  "readonly": false
+}
