@@ -1,0 +1,94 @@
+{
+  "field_id": 6,
+  "settings": {
+    "form_title": "Project enquiry",
+    "form_desc": "",
+    "submit_text": "Send",
+    "submit_text_processing": "Sending…",
+    "antispam_v3": "1",
+    "notification_enable": "1",
+    "notifications": {
+      "1": {
+        "email": "{admin_email}",
+        "replyto": "{field_id=\"2\"}",
+        "message": "{all_fields}"
+      }
+    },
+    "confirmations": {
+      "1": {
+        "type": "message",
+        "message": "Thank you, your message has arrived. We will answer within a week.",
+        "message_scroll": "1"
+      }
+    },
+    "ajax_submit": "1",
+    "anti_spam": {
+      "time_limit": {
+        "enable": "1",
+        "duration": "2"
+      }
+    },
+    "store_spam_entries": "0"
+  },
+  "fields": {
+    "1": {
+      "id": "1",
+      "type": "name",
+      "label": "Your name",
+      "format": "simple",
+      "required": "1",
+      "size": "large"
+    },
+    "2": {
+      "id": "2",
+      "type": "email",
+      "label": "Email",
+      "required": "1",
+      "size": "large",
+      "allowlist": "",
+      "denylist": "",
+      "default_value": ""
+    },
+    "3": {
+      "id": "3",
+      "type": "text",
+      "label": "Where is the project?",
+      "size": "large"
+    },
+    "4": {
+      "id": "4",
+      "type": "select",
+      "label": "Type of project",
+      "size": "large",
+      "choices": {
+        "1": {
+          "label": "Renovation",
+          "value": ""
+        },
+        "2": {
+          "label": "Extension",
+          "value": ""
+        },
+        "3": {
+          "label": "New house",
+          "value": ""
+        },
+        "4": {
+          "label": "Something else",
+          "value": ""
+        }
+      }
+    },
+    "5": {
+      "id": "5",
+      "type": "textarea",
+      "label": "Your project in a few lines",
+      "required": "1",
+      "size": "medium"
+    }
+  },
+  "meta": {
+    "template": "simple-contact-form-template"
+  },
+  "id": 8
+}

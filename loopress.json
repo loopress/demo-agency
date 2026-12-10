@@ -1,0 +1,12 @@
+{
+  "$schema": "https://www.loopress.dev/schema/project-config.json",
+  "plugins": {
+    "polylang": "3.9.3",
+    "wordpress-seo": "29.0",
+    "wpforms-lite": "2.0.5.3"
+  },
+  "themes": {
+    "twentytwentyfive": "1.5"
+  },
+  "activateChildTheme": true
+}

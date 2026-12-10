@@ -1,0 +1,30 @@
+/* Project photos, files in theme/img/: the push copies them into the child theme, so they travel
+   with the code. Cropped once (see README), the plate sets the ratio. */
+.c-photo {
+  display: block;
+  background-color: var(--wp--preset--color--accent-2);
+  background-position: center;
+  background-size: cover;
+}
+
+.c-photo--pins {
+  background-image: url("../img/maison-sous-les-pins.jpg");
+}
+
+.c-photo--cabane {
+  background-image: url("../img/cabane-d-hiver.jpg");
+  background-position: center 60%;
+}
+
+.c-photo--pecheur {
+  background-image: url("../img/maison-de-pecheur.jpg");
+  background-position: center top;
+}
+
+.c-photo--grange {
+  background-image: url("../img/grange-bellevue.jpg");
+}
+
+.c-photo--observatoire {
+  background-image: url("../img/observatoire.jpg");
+}
